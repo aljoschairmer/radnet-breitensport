@@ -51,7 +51,7 @@
     "cli": "node --experimental-strip-types src/cli.ts"
   },
   "dependencies": {
-    "node-html-parser": "^6.1.13"
+    "node-html-parser": "^9.0.22"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",
